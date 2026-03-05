@@ -1,0 +1,19 @@
+# Exclude frontend source — only the compiled build/ output is needed
+frontend/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local environment
+.env
+.venv/
+venv/
+*.egg-info/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

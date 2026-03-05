@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+*.whl
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# Build output
+build/
+
+# Node
+frontend/node_modules/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Databricks
+.databricks/

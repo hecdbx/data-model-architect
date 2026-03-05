@@ -1,0 +1,27 @@
+# Databricks Apps configuration
+command:
+  - "gunicorn"
+  - "app:app"
+  - "--bind"
+  - "0.0.0.0:8000"
+  - "--workers"
+  - "2"
+  - "--timeout"
+  - "300"
+
+env:
+  - name: SERVING_ENDPOINT
+    description: "Foundation model serving endpoint name for Claude 4.6 Opus"
+    value: "databricks-claude-opus-4-6"
+  - name: TOOL_MODE
+    description: "Tool execution mode: 'direct' (PySpark via Databricks Connect) or 'uc' (UCFunctionToolkit). Default: direct"
+    value: "direct"
+  - name: TOOLS_CATALOG
+    description: "Unity Catalog catalog where agent tool functions are registered (UC mode only)"
+    value: "main"
+  - name: TOOLS_SCHEMA
+    description: "Schema where agent tool functions are registered (UC mode only)"
+    value: "data_model_agent"
+  - name: LAKEBASE_PROJECT
+    description: "Lakebase Autoscaling project name for storing generated models"
+    value: "data-model-architect"

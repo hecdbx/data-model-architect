@@ -1,0 +1,12 @@
+flask>=3.0.0
+gunicorn>=23.0.0
+databricks-sdk>=0.38.0
+databricks-connect>=15.1.0
+databricks-langchain>=0.4.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+pydantic>=2.0.0
+pandas>=2.2.0
+mlflow-skinny>=2.19.0
+psycopg[binary]>=3.1.0
